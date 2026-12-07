@@ -20,7 +20,7 @@ COPY ./docs/* /usr/share/nginx/html/
 # Befehl "apk add joe": Paket "joe" (Texteditor) installieren
 # Wenn dieser Schritt fehlschlägt wegen Netzwerkverbindungsproblemen,
 # dann muss evtl. die DNS-Einstellung vom Docker-Daemon angepasst werden,
-# siehe https://forums.docker.com/t/docker-build-with-alpine-fails-to-run-apk/77838/4
+# siehe https://forums.docker.com/t/docker-build-with-alpine-fails-to-run-apk/77838/4 .
 RUN apk update
 RUN apk add joe
 
